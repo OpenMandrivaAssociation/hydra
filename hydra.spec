@@ -57,6 +57,8 @@ chmod 644 LICENSE
 %configure --disable-xhydra
 %make_build
 cd hydra-gtk
+# automake, invoked by the configure macro, stops when this file is missing.
+autoreconf -fi
 %configure
 %make_build
 
