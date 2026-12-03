@@ -19,7 +19,7 @@ BuildRequires:	mysql-devel
 BuildRequires:	ncpfs-devel
 BuildRequires:	pkgconfig(libpq)
 BuildRequires:	pkgconfig(libsvn_fs)
-BuildRequires:	pkgconfig(gtk+-2.0)
+BuildRequires:	pkgconfig(gtk+-3.0)
 BuildRequires:	pkgconfig(libidn)
 BuildRequires:	pkgconfig(libpcre2-8)
 BuildRequires:	pkgconfig(libssh)
