@@ -13,6 +13,8 @@ BuildRequires:	libtool-base
 BuildRequires:	slibtool
 BuildRequires:	make
 BuildRequires:	firebird-devel
+# Headers come from firebird-devel. -lfbclient needs this unversioned symlink.
+BuildRequires:	lib64fbclient-devel
 BuildRequires:	mysql-devel
 BuildRequires:	ncpfs-devel
 BuildRequires:	pkgconfig(libpq)
